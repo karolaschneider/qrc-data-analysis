@@ -1,0 +1,23 @@
+{
+    "task": "mackey_glass",
+    "is_time_series": true,
+    "n_samples": 3000,
+    "noise_level": 0,
+    "units": 1000,
+    "spectral_radius": 0.9,
+    "leaking_rate": 0.3,
+    "ridge_classical": 1e-6,
+    "ridge_quantum": 1e-6,
+    "n_qubits": 14,
+    "n_layers": 2,
+    "train_ratio": 0.75,
+    "warmup_length": 100,
+    "task_info": {
+        "TAU": 17,
+        "GAMMA": 0.1,
+        "BETA": 0.2,
+        "N_EXPONENT": 10.0,
+        "DT": 1, 
+        "LOOKBACK": 14
+    }
+}

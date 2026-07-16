@@ -1,0 +1,16 @@
+{
+    "task": "quantum_circuit",
+    "is_time_series": false,
+    "n_samples": 3000,
+    "noise_level": 0,
+    "units": 1000,
+    "ridge_classical": 1,
+    "ridge_quantum": 1e-8,
+    "n_qubits": 14,
+    "n_layers": 2,
+    "train_ratio": 0.75,
+    "task_info": {
+        "N_QUBITS_TASK_CIRCUIT": 7,
+        "INPUT_DIM_TASK_CIRCUIT": 7
+    }
+}

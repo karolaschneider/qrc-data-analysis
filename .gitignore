@@ -1,0 +1,13 @@
+__pycache__/
+venv/
+.ipynb_checkpoints/
+data/
+*.pyc
+.DS_Store
+ignore/
+experiments/*
+!experiments/.gitkeep
+datasets/*
+!datasets/.gitkeep
+plots/*
+.vscode/
